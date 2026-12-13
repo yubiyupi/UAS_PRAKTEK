@@ -120,6 +120,12 @@
 </div>
             </div>
 
+            <div class="mt-3">
+    <a href="{{ route('dashboard') }}" class="btn btn-secondary">
+        Dashboard
+    </a>
+</div>
+
 
 
         </div>
